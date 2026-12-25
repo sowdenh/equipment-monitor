@@ -1,0 +1,52 @@
+[
+  {
+    "name": "reading",
+    "type": 1,
+    "sequence": 7,
+    "fields": {
+      "uptime_ms": 123456,
+      "temperature_c": 48.5,
+      "supply_v": 24.012,
+      "fan_rpm": 3010,
+      "fan_power": 60,
+      "signal_dbm": -61.5
+    },
+    "bytes": "45 4d 01 01 00 07 00 0d 00 01 e2 40 01 e5 5d cc 0b c2 3c fd 99 e5 dd 90 5c"
+  },
+  {
+    "name": "below freezing",
+    "type": 1,
+    "sequence": 65535,
+    "fields": {
+      "uptime_ms": 0,
+      "temperature_c": -12.3,
+      "supply_v": 0.0,
+      "fan_rpm": 0,
+      "fan_power": 0,
+      "signal_dbm": -120.0
+    },
+    "bytes": "45 4d 01 01 ff ff 00 0d 00 00 00 00 ff 85 00 00 00 00 00 fb 50 ef 59 0e e8"
+  },
+  {
+    "name": "set fan to 85 percent",
+    "type": 2,
+    "sequence": 3,
+    "fields": {
+      "command": 3,
+      "value": 85
+    },
+    "bytes": "45 4d 01 02 00 03 00 03 03 00 55 7f e4 5d 0d"
+  },
+  {
+    "name": "self-test found fan and receiver",
+    "type": 3,
+    "sequence": 12,
+    "fields": {
+      "replying_to": 3,
+      "command": 2,
+      "result": 0,
+      "failed_parts": 5
+    },
+    "bytes": "45 4d 01 03 00 0c 00 05 00 03 02 00 05 4d 9a bd 14"
+  }
+]
